@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Chic - Online Clothing Store</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="store-name">
+            <h1>Minimal <span>Chic</span></h1>
+        </div>
+        <button id="navToggle" class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+        <nav id="mainNav">
+            <ul>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#promos">Promos</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    
+    </header>
+
+    <!-- Hero/Ads Section Carousel -->
+    <section id="ads" class="hero">
+        <div class="hero-carousel">
+            <div class="hero-slide active" data-bg="slide1.jpg">
+                <img src="Assets/minimal chic.png" alt="Minimal Chic">
+                <h1>Minimal Chic</h1>
+                <p>Lightweight, effortless fashion for every day.</p>
+            </div>
+            <div class="hero-slide" data-bg="slide2.jpg">
+                <img src="Assets/New Arrivals.png" alt="New Arrivals">
+                <h1>Shop New Arrivals</h1>
+                <p>Fresh styles, minimal clutter. Discover your look.</p>
+            </div>
+            <div class="hero-slide" data-bg="slide3.jpg">
+                <img src="Assets/Flash sale.png" alt="Flash Sale">
+                <h1>Flash Sale</h1>
+                <p>20% Off select items. Limited time only!</p>
+            </div>
+            <div class="hero-slide" data-bg="slide4.jpg">
+                <img src="Assets/Shipping.png" alt="Free Shipping">
+                <h1>Fast & Free Shipping</h1>
+                <p>On all orders over $50. Shop with confidence.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sliding Gallery -->
+    <section id="gallery">
+        <h2 class="text-center mb-4">Product Gallery</h2>
+        <div class="gallery-filters">
+            <button class="gallery-filter" data-filter="all">All</button>
+            <button class="gallery-filter" data-filter="new">New</button>
+            <button class="gallery-filter" data-filter="essentials">Essentials</button>
+            <button class="gallery-filter" data-filter="sale">Sale</button>
+        </div>
+        <div class="gallery-wrapper">
+            <button class="gallery-btn prev" id="galleryPrev">‹</button>
+            <div class="gallery-grid" id="galleryGrid">
+               
+                <div class="gallery-item" data-category="new">
+                    <img src="Assets/crop tee.jpg" alt="Cropped Tee">
+                    <span>Cropped Tee</span>
+                    <span class="gallery-price">K150</span>
+                    <button class="add-to-cart" data-name="Cropped Tee" data-price="150">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="essentials">
+                    <img src="Assets/checkered dress.jpg" alt="">
+                    <span>Black Checkered Dress</span>
+                    <span class="gallery-price">K250</span>
+                    <button class="add-to-cart" data-name="Black Checkered Dress" data-price="250">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="sale">
+                    <img src="Assets/overalls.jpg" alt="Boho Jumpsuit">
+                    <span>Boho Jumpsuit</span>
+                    <span class="gallery-price">K300</span>
+                    <button class="add-to-cart" data-name="Boho Jumpsuit" data-price="300">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="new">
+                    <img src="Assets/Plus Size Bow Front Flounce Sleeve 2 In 1 Dress,Graduation Dress.jpg" alt="Graduation Dress">
+                    <span>Graduation Dress</span>
+                    <span class="gallery-price">K350</span>
+                    <button class="add-to-cart" data-name="Graduation Dress" data-price="350">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="essentials">
+                    <img src="Assets/long sleeved croppy.jpg" alt="Long Sleeved Croppy">
+                    <span>Long Sleeved Croppy</span>
+                    <span class="gallery-price">K150</span>
+                    <button class="add-to-cart" data-name="Long Sleeved Croppy" data-price="150">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="sale">
+                    <img src="Assets/frCO8z_d.jpg" alt="Strapped Croppy">
+                    <span>Strapped Croppy</span>
+                    <span class="gallery-price">K150</span>
+                    <button class="add-to-cart" data-name="Strapped Croppy" data-price="150">Add to Cart</button>
+                </div>
+
+                <div class="gallery-item" data-category="new">
+                    <img src="Assets/denim skirt.jpg" alt="Denim Skirt">
+                    <span>Denim Skirt</span>
+                    <span class="gallery-price">K100</span>
+                    <button class="add-to-cart" data-name="Denim Skirt" data-price="100">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="essentials">
+                    <img src="Assets/Pink Pants With Bow Decoration.jpg" alt="Pink Pants With Bow Decoration">
+                    <span>Pink Pants With Bow Decoration</span>
+                    <span class="gallery-price">K190</span>
+                    <button class="add-to-cart" data-name="Pink Pants With Bow Decoration" data-price="190">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="sale">
+                    <img src="Assets/Black bow jeans.jpg" alt="Black bow jeans">
+                    <span>Black bow jeans</span>
+                    <span class="gallery-price">K190</span>
+                    <button class="add-to-cart" data-name="Black bow jeans" data-price="150">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="new">
+                    <img src="Assets/manasi.jpg" alt="Manasi Jeans">
+                    <span>Manasi Jeans</span>
+                    <span class="gallery-price">K150</span>
+                    <button class="add-to-cart" data-name="Manasi Jeans" data-price="150">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="essentials">
+                    <img src="Assets/Faded black jeans.jpg" alt="Faded black jeans">
+                    <span>Faded black jeans</span>
+                    <span class="gallery-price">K180</span>
+                    <button class="add-to-cart" data-name="Faded black jeans" data-price="180">Add to Cart</button>
+                </div>
+
+                <div class="gallery-item" data-category="sale">
+                    <img src="Assets/SHEIN.jpg" alt="Pink Tween Dress">
+                    <span>Pink Tween Dress</span>
+                    <span class="gallery-price">K250</span>
+                    <button class="add-to-cart" data-name="White Pants" data-price="250">Add to Cart</button>
+                </div>
+
+                <div class="gallery-item" data-category="new">
+                    <img src="Assets/Stonewashed Heart Pattern High Waist Flare Leg Jeans.jpg" alt="Stonewashed Heart Pattern Flare Leg Jeans">
+                    <span>Stonewashed Heart Pattern Flare Leg Jeans</span>
+                    <span class="gallery-price">K190</span>
+                    <button class="add-to-cart" data-name="Stonewashed Heart Pattern Flare Leg Jeans" data-price="190">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="essentials">   
+                    <img src="Assets/venti's outfit_.jpg" alt="venti's outfit">
+                    <span>Venti's Outfit</span>
+                    <span class="gallery-price">K400</span>
+                    <button class="add-to-cart" data-name="venti's outfit" data-price="400">Add to Cart</button>
+                </div>
+                <div class="gallery-item" data-category="sale">
+                    <img src="Assets/V-Neck Lace Strap Slouchy Sweater.jpg" alt="V-Neck Lace Strap Slouchy Sweater">
+                    <span>V-Neck Lace Strap Slouchy Sweater</span>
+                    <span class="gallery-price">K150</span>
+                    <button class="add-to-cart" data-name="V-Neck Lace Strap Slouchy Sweater" data-price="150">Add to Cart</button>
+                </div>
+
+                <div class="gallery-item" data-category="new">
+                    <img src="Assets/pink dress.jpg" alt="pink dress">
+                    <span>Barbie Core Denim Dress</span>
+                    <span class="gallery-price">K250</span>
+                    <button class="add-to-cart" data-name="pink dress" data-price="250">Add to Cart</button>
+                    </div>
+
+                    <div class="gallery-item" data-category="essentials">
+                    <img src="Assets/skirt.jpg" alt="skirt">    
+                    <span>Red Checkered Skirt</span>
+                    <span class="gallery-price">K100</span>
+                    <button class="add-to-cart" data-name="Red Checkered Skirt" data-price="100">Add to Cart</button>
+                    </div>
+
+                <div class="gallery-item" data-category="sale">
+                    <img src="Assets/Pleated Denim Tube Dress.jpg" alt="Pleated Denim Tube Dress">
+                    <span>Pleated Denim Tube Dress</span>
+                    <span class="gallery-price">K180</span>
+                    <button class="add-to-cart" data-name="Pleated Denim Tube Dress" data-price="180">Add to Cart</button>
+                </div>           
+                
+            </div>
+            <button class="gallery-btn next" id="galleryNext">›</button>
+        </div>
+    </section>
+
+    <!-- Banner Section: Visual Breather -->
+    <section class="site-banner">
+        <div class="banner-content">
+            <img src="Assets/banner.png" alt="Seasonal Collection" class="banner-img">
+            <div class="banner-text">
+                <h3>Seasonal Collection</h3>
+                <p>Refresh your wardrobe with our latest arrivals. Light, chic, and perfect for every occasion.</p>
+                <a href="#order" class="banner-btn">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <h2 class="portfolio-title">Our Style</h2>
+        <div class="portfolio-showcase">
+            <div class="portfolio-featured">
+                <img src="/Assets/summer.png" alt="Summer Vibes">
+                <div class="portfolio-caption">
+                    <h3>Summer Vibes</h3>
+                    <p>Breezy, light, and perfect for sunny days.</p>
+                </div>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <img src="/Assets/winter.png" alt="Winter Chic">
+                    <div class="portfolio-caption">
+                        <h4>Winter Chic</h4>
+                        <p>Layered looks for cool confidence.</p>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <img src="/Assets/urban.png" alt="Urban Edge">
+                    <div class="portfolio-caption">
+                        <h4>Urban Edge</h4>
+                        <p>Minimal, bold, and city-ready.</p>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <img src="/Assets/boho.png" alt="Boho Dreams">
+                    <div class="portfolio-caption">
+                        <h4>Boho Dreams</h4>
+                        <p>Soft, flowy, and free-spirited.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promos Section -->
+    <section id="promos" class="promos-section">
+        <h2 class="promos-title">Current Promos</h2>
+        <div class="promos-grid">
+            <div class="promo-card promo-sale">
+                <div class="promo-icon">💸</div>
+                <h3>Flash Sale</h3>
+                <p>20% off all new arrivals. Limited time only!</p>
+            </div>
+            <div class="promo-card promo-bundle">
+                <div class="promo-icon">🛍️</div>
+                <h3>Bundle & Save</h3>
+                <p>Buy 2, get 1 free on select essentials.</p>
+            </div>
+            <div class="promo-card promo-shipping">
+                <div class="promo-icon">🚚</div>
+                <h3>Free Shipping</h3>
+                <p>On all orders over $50. No code needed.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section (replaces Online Ordering) -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="Assets/about-banner.png" alt="About Minimal Chic" />
+            </div>
+            <div class="about-content">
+                <h2 class="about-title">About Minimal Chic</h2>
+                <p>
+                    Minimal Chic is a lightweight, modern online clothing store inspired by effortless style and everyday confidence. 
+                    We believe in fashion that feels as good as it looks—clean lines, soft fabrics, and timeless pieces that fit your life.
+                </p>
+                <p>
+                    Our collections are curated for those who value simplicity, comfort, and a touch of boldness. 
+                    From essential basics to statement pieces, we’re here to help you build a wardrobe you love—one that’s always in style, never overdone.
+                </p>
+                <div class="about-highlights">
+                    <div>
+                        <span class="about-icon">🌱</span>
+                        <span>Ethically Sourced</span>
+                    </div>
+                    <div>
+                        <span class="about-icon">🚚</span>
+                        <span>Fast, Free Shipping</span>
+                    </div>
+                    <div>
+                        <span class="about-icon">💬</span>
+                        <span>Personalized Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2 class="contact-title">Let's Connect</h2>
+                <p class="contact-desc">
+                    Have a question, want to collaborate, or just want to say hi? <br>
+                    Our team is here to help you with sizing, orders, or anything else. <br>
+                    <strong>We'd love to hear from you!</strong>
+                </p>
+                <div class="contact-cta">
+                    <a href="https://wa.me/YOUR_NUMBER?text=Hi, about your order..." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+            <form id="contactForm" class="contact-form">
+                <div class="form-row">
+                    <label for="contactType">Type</label>
+                    <select id="contactType" required>
+                        <option value="">Select</option>
+                        <option>Seller</option>
+                        <option>Designer</option>
+                        <option>Customer</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="contactName">Name</label>
+                    <input type="text" id="contactName" required>
+                </div>
+                <div class="form-row">
+                    <label for="contactEmail">Email</label>
+                    <input type="email" id="contactEmail" required>
+                </div>
+                <div class="form-row">
+                    <label for="contactMsg">Message</label>
+                    <textarea id="contactMsg" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="contact-submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Cart Icon and Sidebar -->
+    <div id="cartIcon" class="cart-icon">
+        <span id="cartCount">0</span>
+        🛒
+    </div>
+    <div id="cartSidebar" class="cart-sidebar">
+        <h3>Your Cart</h3>
+        <ul id="cartItems"></ul>
+        <div id="cartTotal" style="margin: 1rem 0; font-weight: bold;"></div>
+        <button id="checkoutBtn" class="checkout-btn">Proceed to Checkout</button>
+        <button id="closeCart" class="close-cart-btn">Close</button>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="payment-modal">
+        <div class="payment-modal-content">
+            <button id="closePaymentModal" class="modal-close-btn">&times;</button>
+            <h2>Payment Method</h2>
+            <form id="paymentForm">
+                <div class="payment-options">
+                    <div class="payment-option">
+                        <input type="radio" id="creditCard" name="payment" value="creditCard" checked>
+                        <label for="creditCard">
+                            <div class="payment-logo">💳</div>
+                            <span>Credit Card</span>
+                        </label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" id="debitCard" name="payment" value="debitCard">
+                        <label for="debitCard">
+                            <div class="payment-logo">🏧</div>
+                            <span>Debit Card</span>
+                        </label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" id="mobileWallet" name="payment" value="mobileWallet">
+                        <label for="mobileWallet">
+                            <div class="payment-logo">📱</div>
+                            <span>Mobile Wallet</span>
+                        </label>
+                    </div>
+                    <div class="payment-option">
+                        <input type="radio" id="bankTransfer" name="payment" value="bankTransfer">
+                        <label for="bankTransfer">
+                            <div class="payment-logo">🏦</div>
+                            <span>Bank Transfer</span>
+                        </label>
+                    </div>
+                </div>
+                <button type="submit" class="confirm-payment-btn">Confirm Payment</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Confirmation Popup -->
+    <div id="confirmationPopup" class="confirmation-popup">
+        <div class="confirmation-content">
+            <div class="confirmation-icon">✓</div>
+            <h2>Order Confirmed!</h2>
+            <p id="confirmationMessage">Your order has been placed successfully.</p>
+            <button id="closeConfirmation" class="close-confirmation-btn">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="footer-logo">Minimal <span>Chic</span></span>
+                <p class="footer-tagline">Effortless style, every day.</p>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="#gallery">Gallery</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#promos">Promos</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            
+            <div class="footer-social">
+                <a href="#" title="Instagram" class="footer-social-icon">📸</a>
+                <a href="#" title="Twitter" class="footer-social-icon">🐦</a>
+                <a href="#" title="Facebook" class="footer-social-icon">📘</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2025 Minimal Chic. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <!-- Link to external JS file -->
+    <script src="script.js"></script>
+</body>
+</html>
